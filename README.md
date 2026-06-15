@@ -1,1 +1,0 @@
-# NazikOzturk.github.io
